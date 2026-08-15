@@ -11,7 +11,7 @@
 > Personal homelab for DevOps & infrastructure experience.
 > - Virtualization: Proxmox VE
 > - OS: Linux Ubuntu Server
-> - IaaS & Automation: Terraform, Ansible, GitOps
+> - IaaC & Automation: Terraform, Ansible, GitOps
 > - Containerization: Docker-first approach
 > - Networking: Traefik, Cloudflare Zero Trust, AdGuard Home
 > - Monitoring: Grafana, InfluxDB
