@@ -5,7 +5,7 @@
 ## ⚙️ Projects
 
 <details>
-<summary><h4>🏠 HomeLab</h3></summary>
+<summary>🏠 HomeLab</summary>
 <br>
   
 > Personal homelab for DevOps & infrastructure experience.
