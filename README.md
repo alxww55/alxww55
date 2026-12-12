@@ -24,5 +24,5 @@ Let the journey begin!
 ## 📊 GitHub Stats
 <div align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=alxww55&hide_title=false&hide_rank=false&rank_icon=github&show_icons=true&disable_animations=false&theme=github_dark_dimmed&locale=en&hide_border=false&count_private=true" height="150" alt="stats graph"  />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=alxww55&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=github_dark_dimmed&hide_border=false" height="150" alt="languages graph"  />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=alxww55&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=4&theme=github_dark_dimmed&hide_border=false" height="150" alt="languages graph"  />
 </div>
